@@ -1,0 +1,37 @@
+# Virtual environment
+venv/
+.venv/
+
+# API keys and secrets
+.env
+.env.local
+*.key
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Browser profile (contains cookies, logins, cache)
+# НЕ КОММИТИТЬ - содержит личные данные!
+~/.browser-agent/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test/temp files
+*.tmp
+.coverage
+htmlcov/
